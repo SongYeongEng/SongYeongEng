@@ -11,3 +11,16 @@
 </div>
 
 ![Leetcode Stats](https://leetcard.jacoblin.cool/HomuraSh)
+
+
+## Open-source development
+
+I work on software engineering, interactive systems and AI-assisted development.
+
+- [OCC-1 YourCoin](https://github.com/occ-protocol/occ1-yourcoin) — authored an experimental MIT-licensed object-centric game currency protocol in Sui Move at Sui HackerHouse 2025.
+- [Tau #165](https://github.com/taubyte/tau/pull/165) — removed an unused SQLite dependency.
+- [Tau #148](https://github.com/taubyte/tau/pull/148) — contributed repository cleanup.
+- [pandas #58588](https://github.com/pandas-dev/pandas/pull/58588) — contributed documentation concerning Boolean Series shifting and missing values.
+- [Agent Reasoning Protocols](https://github.com/SongYeongEng/agent-reasoning-protocols) — structured workflows for coding agents.
+
+Current interests: developer tooling, structured agent workflows, and reproducible engineering practices.
